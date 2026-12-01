@@ -1,6 +1,6 @@
 # Real-Time Weather Monitoring System
 
-![Weather Monitoring System Architecture](weather-devsecops-architecture.png)
+![Weather Monitoring System Architecture](weather-devsecops-architecture.png.png)
 
 ## Project Overview
 
